@@ -1,0 +1,25 @@
+{
+  "seed": 20261220,
+  "factory_kek_hex": "03141592653589793238462643383279fcebea6d9aca7686cdc7b9d9bcc7cd86",
+  "note": "All key material below is invented (seeded RNG). The factory KEK is the published product-line constant; a correct port must reproduce every expected value.",
+  "cases": [
+    {
+      "name": "ivp0_unwrap",
+      "ivp0_blob_hex": "1660e32b255e1656b4406dfffe9f3549a4303c2f52a0eb937d02bc8d1b382e46932576af587581f2cb11093959fc67b2942b650a0c37510be3a7b6b5f5cf35717c63b96a7c280464c41a9acf70381a05908ef76ac1253adf686727828c10ac2f",
+      "expected_record_hex": "44454b327a8e0000a6a5384b3adcf5393fa34890969e8c5a5446009b5f8275e45a428b9b0368fb16486f0f899e6050f40f1852181c393d4a52e0ddff095b0c630000000000000000000000000000000000000000000000000000000000000000",
+      "expected_dek_hex": "5a428b9b0368fb16486f0f899e6050f40f1852181c393d4a52e0ddff095b0c63"
+    },
+    {
+      "name": "sector_roundtrip",
+      "dek_hex": "5a428b9b0368fb16486f0f899e6050f40f1852181c393d4a52e0ddff095b0c63",
+      "stored_ciphertext_hex": "ecb5c9591ebc6ef92e418aa5d977aa4409c94ada6a1019b973abafe730b2ad86",
+      "expected_plaintext_hex": "5b61fa0306ae5f9aaf6bc929ecaecf8a7b373006216156ba1d7cf84e5e052eff"
+    },
+    {
+      "name": "transcription_guard",
+      "wrong_kek_hex": "03141592653589793238462643383279fcebea6d9aca7686cdc7b9d9dcc7cd86",
+      "ivp0_blob_hex": "1660e32b255e1656b4406dfffe9f3549a4303c2f52a0eb937d02bc8d1b382e46932576af587581f2cb11093959fc67b2942b650a0c37510be3a7b6b5f5cf35717c63b96a7c280464c41a9acf70381a05908ef76ac1253adf686727828c10ac2f",
+      "expected": "unwrap must FAIL the DEK2 magic check with this KEK"
+    }
+  ]
+}

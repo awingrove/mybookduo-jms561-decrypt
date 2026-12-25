@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+# generated test fixtures - recreate in seconds with make_test_disk.py
+testdisk.img
+synthetic_log_page.txt
+*.log
+*.progress
