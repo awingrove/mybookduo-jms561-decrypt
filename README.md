@@ -87,3 +87,7 @@ between a typo and a tool that confidently outputs garbage).
 * Verified against CFU-1033-era My Book Duo firmware. Other JMicron
   products (JMS567/JMS579 "WDv2" records) look architecturally similar
   but need their own pass.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
